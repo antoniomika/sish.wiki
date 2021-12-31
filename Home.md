@@ -1,1 +1,1 @@
-Deploy with systemd.
+Welcome to the sish wiki!
